@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "05d95925-cc1a-4583-a358-42881c8c2792"
+      }
+    },
+    "android": {
+      "package": "com.ohadmoscko.candlecraftmobile"
+    }
+  }
+}
